@@ -4,7 +4,7 @@
 
 <a href="https://jelly-express.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img
-    src="https://img.shields.io/badge/🎰_ИГРАТЬ_В_JELLY_EXPRESS_С_ПРОМОКОДОМ_LIKE1_-ff007f?style=for-the-badge&labelColor=111827"
+    src="https://img.shields.io/badge/🎰_ИГРАТЬ_В_JELLY_EXPRESS_-ff007f?style=for-the-badge&labelColor=111827"
     alt="Играть в Jelly Express (Желе Экспресс) с промокодом LIKE1"
     width="500"
     style="display:block; margin:18px auto;"
